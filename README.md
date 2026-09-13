@@ -33,7 +33,7 @@ An **AI-engineering project** combining LLM integration, a backend API layer, an
 ### 📫 Reach me
 
 - 📧 Ayubabdelgawad@gmail.com
-- 💼 LinkedIn: <!-- TODO: paste your LinkedIn URL -->
+- 💼 LinkedIn: https://www.linkedin.com/in/ayub-abdelgawad-57ab9b284/
 
 <!--
 Tip: this file lives in a repo named EXACTLY "ayubDabug" (same as your username).
